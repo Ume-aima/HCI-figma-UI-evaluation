@@ -1,8 +1,10 @@
 # HCI Assignment: Checking the UI of a Travel App Template in Figma
 
 **Name:** Ume Aiman Shahzad
+**Ag no.:** 2023-ag-9691
 **University:** University of Agriculture Faisalabad
-**Course:** Human Computer Interaction
+**Course Title:** Human Computer Interaction
+**Course Code:** IT-601
 **Date:** 14 November 2026
 
 ---
